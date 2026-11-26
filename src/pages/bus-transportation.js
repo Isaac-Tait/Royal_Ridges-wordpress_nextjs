@@ -38,7 +38,9 @@ const DayCamp = () => {
             <h3 className="text-green-200 font-semibold text-xl">
               East One (1) Bus Route
             </h3>
-            <h4 className="font-semibold">NW Gospel Church/Camas</h4>
+            <h4 className="">
+              <span className="font-bold">Camas</span>/NW Gospel Church
+            </h4>
             <p className="ml-2">7:50am/4:20pm</p>
             <p className="ml-2">
               Drop Off Time&nbsp;
@@ -52,7 +54,9 @@ const DayCamp = () => {
             >
               1420 NE 3rd Avenue Camas, WA
             </a>
-            <h4 className="font-semibold">NW Gospel Church - East Vancouver</h4>
+            <h4 className="">
+              <span className="font-bold">Eastside</span>/NW Gospel Church
+            </h4>
             <p className="ml-2">8:10am/4:00pm</p>
             <a
               href="https://goo.gl/maps/hpvKZQcPRKAxzEKo9"
@@ -83,7 +87,9 @@ const DayCamp = () => {
             <p className="italic ml-2 text-xs">
               (Use parking lot nearest to the street)
             </p>
-            <h4 className="font-semibold">NW Gospel Church/Summit View</h4>
+            <h4 className="">
+              <span className="font-bold">Summit View</span>/NW Gospel Church
+            </h4>
             <p className="ml-2">8:20am/4:00pm</p>
             <a
               href="https://maps.app.goo.gl/2YeLPSmSzJv1jSmeA"
@@ -149,7 +155,9 @@ const DayCamp = () => {
               2007 East 12th Street Vancouver, WA
             </a>
             <p className="italic ml-2 text-xs">
-              (South parking lot next to The Portal)
+              (Bus pickup in front of church on Reserve St. Parents may park in
+              spaces near the church. Please do not park in front of The
+              Portal.)
             </p>
             <h4 className="font-semibold">City Harvest Church</h4>
             <p className="ml-2">8:05am/4:00pm</p>
@@ -161,6 +169,9 @@ const DayCamp = () => {
             >
               8100 NW 9th Avenue Vancouver, WA
             </a>
+            <p className="italic ml-2 text-xs">
+              (Use larger parking lot south of the driveway.)
+            </p>
             <hr />
             <h3 className="text-green-200 font-semibold text-xl mt-6">
               West Two Bus Route
