@@ -64,7 +64,7 @@ const TheaterCamp = () => {
             <hr />
             <div className="my-4 ml-2 text-center">
               <p>
-                <span className="text-green-200 font-semibold">Week #5</span> -
+                <span className="text-green-200 font-semibold">Week #3</span> -
                 July 5-9 (Grades 3-5)
               </p>
               <p>

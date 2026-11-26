@@ -64,7 +64,7 @@ const SportCamp = () => {
             <div className="my-4 ml-2 text-center">
               <p>
                 <span className="text-green-200 font-semibold">Week #1</span> -
-                June 22-26 (Grades 5-7){" "}
+                N/A{" "}
               </p>
               <p>
                 <span className="text-green-200 font-semibold">Week #2</span> -

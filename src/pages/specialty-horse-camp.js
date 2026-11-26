@@ -70,7 +70,7 @@ const Staff = () => {
             completed formal riding lessons or attended a Royal Ridges Summer
             Horse Camp
           </p>
-
+          {/*}
           <h3 className="font-semibold text-xl mt-4">
             Vaulting Camp -{" "}
             <span className="text-sm italic">&nbsp;ages 8 - 16</span> (Week 5) -
@@ -100,6 +100,7 @@ const Staff = () => {
             Campers will also take the reins, learn how to harness a miniature
             horse, and learn new driving skills each day.
           </p>
+          */}
           <hr />
           <div className="text-center mt-6">
             <p>

@@ -133,13 +133,51 @@ const DayPaintBall = () => {
               </span>
             </p>
           </div>
+          <hr />
+          <Link
+            href="https://www.ultracamp.com/info/upcomingSessions.aspx?idCamp=1145&campCode=151&lnkCategory=Paintball+Camp"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-yellow-400 font-extrabold text-3xl text-center hover:underline hover:text-indigo-400 flex justify-center"
+          >
+            Register for Airsoft Camp
+          </Link>
+          <div className="text-green-200 ml-4 my-4 text-center">
+            <p>Monday-Friday 9 am - 3:30 pm</p>
+            <p>$445* for the week</p>
+            <p className="text-xs font-semibold">
+              (*Price Includes bus transportation)
+            </p>
+            <p>Weeks available for Grades 3rd - 6th and Grades 6th - 9th</p>
+          </div>
+
+          <div className="my-2 ml-2 text-center">
+            <p>
+              <span className="text-green-200 font-semibold">Week #3</span> -
+              July 5-9 (Grades 6-9)
+            </p>
+            <p>
+              <span className="text-green-200 font-semibold">Week #3</span> -
+              July 26-30 (Grades 3-6)
+            </p>
+          </div>
+          <hr />
+
+          <p className="italic my-4">
+            Experience thrilling, action-packed outdoor fun with our AirSoft
+            Camp! Each morning, campers focus on safety, equipment handling, and
+            gameplay techniques. In the afternoons, they hit the field for
+            active games centered on leadership and teamwork. All necessary
+            equipment is provided.
+          </p>
+
           <a
             href="https://www.ultracamp.com/clientlogin.aspx?idCamp=1145&campCode=151"
             target="_blank"
             rel="noopener noreferrer"
             className="text-yellow-400 font-extrabold text-3xl text-center hover:underline hover:text-indigo-400 flex justify-center py-10"
           >
-            Register for Paintball Camp
+            Register for Airsoft Camp
           </a>
         </div>
       </div>
