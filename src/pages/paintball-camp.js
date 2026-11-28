@@ -157,7 +157,7 @@ const DayPaintBall = () => {
               July 5-9 (Grades 6-9)
             </p>
             <p>
-              <span className="text-green-200 font-semibold">Week #3</span> -
+              <span className="text-green-200 font-semibold">Week #6</span> -
               July 26-30 (Grades 3-6)
             </p>
           </div>
