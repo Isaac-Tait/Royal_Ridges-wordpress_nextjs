@@ -134,6 +134,14 @@ const DayPaintBall = () => {
             </p>
           </div>
           <hr />
+
+          <Image
+            src="https://res.cloudinary.com/mountaintopcoding-127956/image/upload/v1796172947/Royal-Ridges/2027%20Photos/Airsoft_Camp__Web_UC_2027_svrwwl.png"
+            alt="paintball_day_camp"
+            width={400}
+            height={400}
+            className="w-1/2 flex mx-auto rounded-xl my-6"
+          />
           <Link
             href="https://www.ultracamp.com/info/upcomingSessions.aspx?idCamp=1145&campCode=151&lnkCategory=Paintball+Camp"
             target="_blank"

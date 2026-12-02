@@ -20,7 +20,7 @@ const DayCamp = () => {
         {/*Column 2*/}
         <div className="mr-4 overflow-y-scroll">
           <Image
-            src="https://res.cloudinary.com/mountaintopcoding-127956/image/upload/v1763177575/Royal-Ridges/Summer_Bus_Service_Website_2026_escdja.png"
+            src="https://res.cloudinary.com/mountaintopcoding-127956/image/upload/v1796172948/Royal-Ridges/2027%20Photos/Summer_Bus_Service__Website_2027_zwkajo.png"
             alt="summer bus service"
             className="w-1/2 flex mx-auto rounded-xl my-6"
             width={400}

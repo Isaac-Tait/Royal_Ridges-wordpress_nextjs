@@ -21,8 +21,7 @@ const DayHorseCamp = () => {
         {/*Column 2*/}
         <div className="mr-4 overflow-y-scroll">
           <Image
-            src="https://res.cloudinary.com/mountaintopcoding-127956/image/upload/v1698884262/royalRidges/Horse_Camp_Website__24_dskych.png"
-            alt="day_horse_camp"
+            src="https://res.cloudinary.com/mountaintopcoding-127956/image/upload/v1796172949/Royal-Ridges/2027%20Photos/Arena_Horse_Camp__Website_27_rulxwo.png"
             width={400}
             height={400}
             className="w-1/2 mx-auto rounded-xl my-6"

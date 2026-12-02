@@ -21,7 +21,7 @@ const Staff = () => {
         {/*Column 2*/}
         <div className="mr-4 overflow-y-scroll">
           <Image
-            src="https://res.cloudinary.com/mountaintopcoding-127956/image/upload/v1762742805/Royal-Ridges/Specialty_Horse_Camps_Web_25_il8tl4.png"
+            src="https://res.cloudinary.com/mountaintopcoding-127956/image/upload/v1796172949/Royal-Ridges/2027%20Photos/Specialty_Horse_Camps__Web_27_cbqsc7.png"
             alt="multi-week-camp"
             width={400}
             height={400}

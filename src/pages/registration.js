@@ -21,7 +21,7 @@ const SummerReg = () => {
         {/*Column 2*/}
         <div className="mr-4 ">
           <Image
-            src="https://res.cloudinary.com/mountaintopcoding-127956/image/upload/v1762742806/Royal-Ridges/Summer_Camp_Descriptions_-_2026_ry4mg8.png"
+            src="https://res.cloudinary.com/mountaintopcoding-127956/image/upload/v1796172949/Royal-Ridges/2027%20Photos/Summer_Camp_Descriptions_-_2027_xtc8le.png"
             alt="summer camp descriptions"
             width={400}
             height={400}

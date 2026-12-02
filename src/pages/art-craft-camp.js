@@ -21,7 +21,7 @@ export default function RecSportCamp() {
         {/* Column 2*/}
         <div className="flex flex-col mr-4 overflow-y-scroll">
           <Image
-            src="https://res.cloudinary.com/mountaintopcoding-127956/image/upload/v1729788079/Royal-Ridges/Art_Camp_UC_25_okj2zb.png"
+            src="https://res.cloudinary.com/mountaintopcoding-127956/image/upload/v1796172947/Royal-Ridges/2027%20Photos/Craft_Camp__Web_UC_27_i51vux.png"
             alt="art and craft camp"
             width={400}
             height={400}
