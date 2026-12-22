@@ -6,7 +6,7 @@ const SUMMER_NAV = [
   { name: "Bus Transportation", href: "/bus-transportation" },
   { name: "Horse Camp", href: "/horse-camp" },
   { name: "Paintball/Airsoft Camp", href: "/paintball-camp" },
-  { name: "Recreational Sports Camp", href: "/sports-camp" },
+  { name: "Sports Camp", href: "/sports-camp" },
   { name: "Specialty Horse Camp", href: "/specialty-horse-camp" },
   { name: "Theater Camp", href: "/theater-camp" },
   { name: "FAQs", href: "/faq" },
